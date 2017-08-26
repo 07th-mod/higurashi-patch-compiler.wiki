@@ -17,7 +17,6 @@ Custom flags
 | GAltSEflow | Alternative SE flow (should be used in the scripts to check which flow is active) | undetermined | No | `2` |
 | GAltSEflowMaxNum | Max value for GAltSEflow flag |  | No |
 | GAltVoicePriority | ??? |  | No |
-| GMOD_SETTING_LOADER | Restore original settings | | - | `LShift + F9` |
 | GFlagForTest1 <br> GFlagForTest2 <br> GFlagForTest3 | These flags can be used for testing new features. Should not be used in stable releases. | | No
 
 
