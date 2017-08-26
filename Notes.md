@@ -28,3 +28,8 @@ Other hotkeys
 - `F7` = Quick Load
 - `F10` = Flag Monitor
 
+Commands
+----
+
+- `ModEnableNVLModeInADVMode();` = Force NVL mode from here even if ADV mode is active.
+- `ModDisableNVLModeInADVMode();` = Use NVL/ADV flag normally.
