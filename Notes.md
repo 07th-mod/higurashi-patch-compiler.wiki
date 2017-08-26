@@ -27,6 +27,8 @@ Other hotkeys
 - `F5` = Quick Save
 - `F7` = Quick Load
 - `F10` = Flag Monitor
+- `.` = Increase Voice Volume
+- `,` = Decrease Voice Volume 
 
 Commands
 ----
