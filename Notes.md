@@ -12,3 +12,20 @@ Custom flags
 | GAltBGM | Toggle BGMAlt directory usage. | 0 = Use BGM directory (default) <br> 1 = Use BGMAlt directory with BGM as fallback | No | `1` |
 | GAltSE | Toggle SEAlt directory usage. | 0 = Use SE directory (default) <br> 1 = Use SEAlt directory with BGM as fallback | No | `3` |
 | GAltVoice | Toggle VoiceAlt directory usage. | 0 = Use Voice directory (default) <br> 1 = Use VoiceAlt directory with BGM as fallback | No | `5` |
+| GAltBGMflow | Alternative BGM flow (should be used in the scripts to check which flow is active) | undetermined, probably values like "original" / "PS3" / "anime OST" | No | `2` |
+| GAltBGMflowMaxNum | Max value for GAltBGMflow flag |  | No|
+| GAltSEflow | Alternative SE flow (should be used in the scripts to check which flow is active) | undetermined | No | `2` |
+| GAltSEflowMaxNum | Max value for GAltSEflow flag |  | No |
+| GAltVoicePriority | ??? |  | No |
+| GMOD_SETTING_LOADER | Restore original settings | | - | `LShift + F9` |
+| GFlagForTest1 <br> GFlagForTest2 <br> GFlagForTest3 | These flags can be used for testing new features. Should not be used in stable releases. | | No
+
+
+Other hotkeys
+----
+
+- `M` = mute / unmute
+- `F5` = Quick Save
+- `F7` = Quick Load
+- `F10` = Flag Monitor
+
