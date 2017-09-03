@@ -16,7 +16,7 @@ Custom flags
 | GAltBGMflowMaxNum | Max value for GAltBGMflow flag |  | No|
 | GAltSEflow | Alternative SE flow (should be used in the scripts to check which flow is active) | undetermined | No | `4` |
 | GAltSEflowMaxNum | Max value for GAltSEflow flag |  | No |
-| GAltVoicePriority | ??? |  | No | `6` |
+| GAltVoicePriority | Priority of voice directories if GAltVoice is active. | 0 = Voice used primary, VoiceAlt as fallback <br> 1 = VoiceAlt used primary, Voice as fallback | No | `0` |
 | GFlagForTest1 <br> GFlagForTest2 <br> GFlagForTest3 | These flags can be used for testing new features. Should not be used in stable releases. | | No
 
 
