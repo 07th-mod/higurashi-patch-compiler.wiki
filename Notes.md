@@ -3,11 +3,11 @@ Custom flags
 
 | Flag name | Description | Values | Used? | Hotkey |
 |---|---|---|---|---|
-| GADVMode | ADV Mode toggle. | 0 = NVL mode <br> 1 = ADV mode (default) | All&nbsp;chapters | `[` |
+| GADVMode | ADV Mode toggle. | 0 = NVL mode <br> 1 = ADV mode (default) | All&nbsp;chapters | `F1` |
 | GLinemodeSp | Used for forcing screen breaks in ADV mode. | Line_WaitForInput for NVL <br> Line_Normal for ADV | All&nbsp;chapters | |
-| GCensor | If enabled the game should use PS3-specific changes. | 0 = 100% original content <br> 1 = original content with non-censoring changes from PS3 (default) <br> 2 = use PS3 updated content but don't remove content that was simply cut out on PS3 <br> 3 = 100% PS3 matching | No | `C` |
+| GCensor | If enabled the game should use PS3-specific changes. | 0 = 100% original content <br> 1 = original content with non-censoring changes from PS3 (default) <br> 2 = use PS3 updated content but don't remove content that was simply cut out on PS3 <br> 3 = 100% PS3 matching | No | `F2` |
 | GCensorMaxNum | Max value for GCensor flag | 3 | |
-| GEffectExtend | Toggle special effects like [onikakushi#88](https://github.com/07th-mod/onikakushi/issues/88). | 0 = No special effects <br> 1 = Special effects enabled (default) | No | `E` |
+| GEffectExtend | Toggle special effects like [onikakushi#88](https://github.com/07th-mod/onikakushi/issues/88). | 0 = No special effects <br> 1 = Special effects enabled (default) | No | `F3` |
 | GEffectExtendMaxNum | Max value for GEffectExtend flag | 1 | |
 | GAltBGM | Toggle BGMAlt directory usage. | 0 = Use BGM directory (default) <br> 1 = Use BGMAlt directory with BGM as fallback | No | `1` |
 | GAltSE | Toggle SEAlt directory usage. | 0 = Use SE directory (default) <br> 1 = Use SEAlt directory with BGM as fallback | No | `3` |
@@ -23,12 +23,13 @@ Custom flags
 Other hotkeys
 ----
 
-- `M` = mute / unmute
 - `F5` = Quick Save
 - `F7` = Quick Load
 - `F10` = Flag Monitor
-- `.` = Increase Voice Volume
-- `,` = Decrease Voice Volume 
+- `M` = Increase Voice Volume
+- `N` = Decrease Voice Volume
+- `Left Shift + M` = Volume 100
+- `Left Shift + N` = Volume 0
 
 Commands
 ----
