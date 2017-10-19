@@ -1,3 +1,17 @@
+Game engine hacks
+----
+
+**Line_ContinueAfterTyping**
+- Waits for text. (Vanilla)
+- Also waits for voice if last Line_* command is Line_Continue and game mode is auto. (Patched)
+
+**Line_Continue**
+- Disables all voice waits in every frame until game use another Line_ command. (Vanilla)
+- Also waits for text. (Patched)
+
+**WaitForVoice()**
+- Use `WaitForVoice(<channel>)` to add voice wait manually. Useful for continuation without Line_WaitForInput.
+
 Custom flags
 ----
 
