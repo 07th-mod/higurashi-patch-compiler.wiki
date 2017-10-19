@@ -9,8 +9,13 @@ Game engine hacks
 - Disables all voice waits in every frame until game use another Line_ command. (Vanilla)
 - Also waits for text. (Patched)
 
-**WaitForVoice()**
-- Use `WaitForVoice(<channel>)` to add voice wait manually. Useful for continuation without Line_WaitForInput.
+
+Commands
+----
+
+- `WaitForVoice(<channel>);` = Add voice wait manually. Useful for continuation without Line_WaitForInput.
+- `ModEnableNVLModeInADVMode();` = Force NVL mode from here even if ADV mode is active.
+- `ModDisableNVLModeInADVMode();` = Use NVL/ADV flag normally.
 
 Custom flags
 ----
@@ -44,9 +49,3 @@ Other hotkeys
 - `N` = Decrease Voice Volume
 - `Left Shift + M` = Volume 100
 - `Left Shift + N` = Volume 0
-
-Commands
-----
-
-- `ModEnableNVLModeInADVMode();` = Force NVL mode from here even if ADV mode is active.
-- `ModDisableNVLModeInADVMode();` = Use NVL/ADV flag normally.
