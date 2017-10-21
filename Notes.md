@@ -13,7 +13,7 @@ Game engine hacks
 Commands
 ----
 
-- `WaitForVoice(<channel>);` = Add voice wait manually. Useful for continuation without Line_WaitForInput.
+- `WaitToFinishVoicePlaying(<channel>);` = Add voice wait manually. Useful for continuation without Line_WaitForInput.
 - `ModEnableNVLModeInADVMode();` = Force NVL mode from here even if ADV mode is active.
 - `ModDisableNVLModeInADVMode();` = Use NVL/ADV flag normally.
 
