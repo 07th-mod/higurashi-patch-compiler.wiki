@@ -5,6 +5,10 @@ Start dnSpy. Ensure that the supporting DLLs (such as UnityEngine.dll) are prese
 
 File->Save Module will recompile the dll with all your latest changes.  When you add a new class or function to the code, it won't be available for use right away.  You have to recompile the dll to get those changes to be visible, so be sure to recompile often. (even if you try calling your new function from within the same class, it won't work without a recompile).
 
+You may need to change some settings or else certain classes will fail to compile. Here are the settings I used (they may not be the best ones!):
+
+![dnspy settings](https://i.imgur.com/jc5FpGT.png)
+
 ## Making changes
 Changes need to be made one file at a time, and the updated code needs to be able to compile or you won't be able to save it.  That seems obvious enough, except that there are a bunch of classes in the code that won't compile even before you make any changes.  Hopefully the file you need to change isn't one of them, but if it is I have some tips farther down.
 
