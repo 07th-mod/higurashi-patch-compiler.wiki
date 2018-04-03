@@ -1,5 +1,7 @@
 This is a currently rough draft of how I ported Lipsync from Onikakushi to Himatsubushi.
 
+Supporting code files can be found here https://a.pomfe.co/uqwodk.zip
+
 ```
 -- Game system components --
 Add Layer.MODDrawLayer
