@@ -1,5 +1,7 @@
 This is a currently rough draft of how I ported Lipsync from Onikakushi to Himatsubushi.  Hopefully it's a good reference point for other modifications though.
 
+Credit to p-chang for the original work on this.  I worked on bug fixes and polishing.
+
 Supporting code files can be found here https://a.pomfe.co/uqwodk.zip
 
 ```
