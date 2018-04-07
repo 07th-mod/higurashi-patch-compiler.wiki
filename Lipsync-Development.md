@@ -2,7 +2,7 @@ This is a currently rough draft of how I ported Lipsync from Onikakushi to Himat
 
 Credit to p-chang for the original work on this.  I worked on bug fixes and polishing.
 
-Supporting code files can be found here https://a.pomfe.co/uqwodk.zip
+Supporting code files can be found here https://a.pomfe.co/wznik.7z
 
 ```
 -- Game system components --
@@ -61,4 +61,27 @@ Modify existing script command implementations to accodommate lipsync
 			OperationFadeSprite
 			OperationFadeSpriteWithFiltering
 		*NOTE* that <SOME LOCAL VARIABLE> is because you never know what the decompiler is going to spit out for local variables; it might be intact as "layer", or it might be "num" or whatever else.  The variable should always be the one that represents the layer number, however, and to my knowledge was always the first parameter in the command.
+		
+--- Integrate GLipSync flag ---
+Forgot GLipSync global flag
+	BurikoMemory
+		Add this variable reference		
+			this.variableReference.Add("GLipSync", 74);
+		Set global flag
+			this.SetGlobalFlag("GLipSync", 1);
+	StateNormal
+		Add InputHandler keybinding to toggle GLipSync
+		Add `7 : Lip-Sync\n` to instructions
+		Add `"\nLip-Sync = " + array2[5] + ` (the target assembly may use commas as a string.concat call instead of plus signs)
+		
+--- Fix sprite toggling with lipsync ---
+Add method ModTextureController.ToggleArtStyle
+Replace these lines...
+	AssetManager.Instance.UseNewArt = !AssetManager.Instance.UseNewArt;
+	BurikoMemory.Instance.SetGlobalFlag("GArtStyle", (!AssetManager.Instance.UseNewArt) ? 0 : 1);
+With this line...
+	MODSystem.instance.modTextureController.ToggleArtStyle();
+In these methods
+	StateNormal.InputHandler
+	SwitchButton.Click
 ```
