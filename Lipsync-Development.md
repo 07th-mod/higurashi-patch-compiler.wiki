@@ -2,7 +2,7 @@ This is a currently rough draft of how I ported Lipsync from Onikakushi to Himat
 
 Credit to p-chang for the original work on this.  I worked on bug fixes and polishing.
 
-Supporting code files can be found here https://a.pomfe.co/wznik.7z
+Supporting code files can be found here https://a.pomfe.co/scmlr.zip
 
 ```
 -- Game system components --
