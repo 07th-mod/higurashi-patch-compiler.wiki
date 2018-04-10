@@ -69,6 +69,8 @@ BurikoMemory
 		this.variableReference.Add("GLipSync", 74);
 	Set global flag
 		this.SetGlobalFlag("GLipSync", 1);
+StateNormal.InputHandler
+	Add lipsync toggle handler below the keycode.6 || keycode.alpha6 handler block
 MainUIController.OnGUI()
 	Add `7 : Lip-Sync\n` to instructions
 	Add `"\nLip-Sync = " + array2[5] + ` (the target assembly may use commas as a string.concat call instead of plus signs)
