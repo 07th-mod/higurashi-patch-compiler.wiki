@@ -26,7 +26,7 @@ MoveBustshot(
     int x,
     int y,
     int z,
-    float wait,
+    int wait,
     bool flag
 )
 
@@ -55,9 +55,9 @@ MoveSprite(
     int y,
     int z,
     int angle,
-    float num,
+    int alpha,
     int easetype,
-    float wait,
+    int wait,
     bool flag
 )
 ```
