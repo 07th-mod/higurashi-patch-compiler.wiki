@@ -126,7 +126,7 @@ DrawBustshot(
     bool isblocking
 )
 
-// Parameters of this function seem incorrect and might have changed in later chapters.
+// Params of this function seem incorrect and might have changed in later chapters.
 // z separated from x, y? originx without originy?
 DrawBustshotWithFiltering(
     int layer,
