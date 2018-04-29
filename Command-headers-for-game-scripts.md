@@ -1,5 +1,111 @@
 The command headers can't be simply copied from anywhere in the DLL source code. Instead it needs to be determined from the implementation of that command in `BurikoScriptFile.cs`. This takes time so we don't have the headers for all commands. Here are the ones we have. `unused` means that the argument does not do anything.
 
+Mod commands
+----
+
+```
+ModADVModeSettingLoad(
+    string name,
+    int posx,
+    int posy,
+    int sizex,
+    int sizey,
+    int mleft,
+    int mtop,
+    int mright,
+    int mbottom,
+    int font,
+    int cspace,
+    int lspace,
+    int fsize
+)
+
+ModCallScriptSection(
+    string scriptname,
+    string blockname
+)
+
+ModDrawBustshot(
+    int layer, 
+    int character, 
+    string texture,
+    string filetype, //???
+    int x,
+    int y,
+    int z,
+    bool move,
+    int oldx,
+    int oldy,
+    int oldz,
+    int type,
+    int priority,
+    int wait,
+    bool flag
+)
+
+ModDrawCharacterWithFiltering(
+    int layer,
+    int character,
+    string texture,
+    string filetype,
+    string mask,
+    int x,
+    int y,
+    bool move,
+    int oldx,
+    int oldy,
+    int oldz,
+    int z,
+    int originx,
+    int priority,
+    int wait,
+    bool flag
+)
+
+ModNVLADVModeSettingLoad(
+    string name,
+    int posx,
+    int posy,
+    int sizex,
+    int sizey,
+    int mleft,
+    int mtop,
+    int mright,
+    int mbottom,
+    int font,
+    int cspace,
+    int lspace,
+    int fsize
+)
+
+ModNVLModeSettingLoad(
+    string name,
+    int posx,
+    int posy,
+    int sizex,
+    int sizey,
+    int mleft,
+    int mtop,
+    int mright,
+    int mbottom,
+    int font,
+    int cspace,
+    int lspace,
+    int fsize
+)
+
+ModPlayVoiceLS(
+    int channel,
+    int character,
+    string filename, //.ogg
+    int volume,
+    bool flag
+)
+```
+
+Engine Commands
+----
+
 ```
 DrawBustshot(
     int layer,
@@ -22,7 +128,7 @@ DrawBustshot(
 
 MoveBustshot(
     int layer,
-    string textureName,
+    string texture,
     int x,
     int y,
     int z,
