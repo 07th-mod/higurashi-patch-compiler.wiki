@@ -25,7 +25,7 @@ ModCallScriptSection(
     string blockname
 )
 
-ModDrawBustshot(
+ModDrawCharacter(
     int layer, 
     int character, 
     string texture,
@@ -47,7 +47,7 @@ ModDrawCharacterWithFiltering(
     int layer,
     int character,
     string texture,
-    string filetype,
+    string defaultSprite, // "0" / "1" / "2", used when LipSync is disabled
     string mask,
     int x,
     int y,
