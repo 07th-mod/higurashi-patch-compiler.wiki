@@ -37,6 +37,9 @@ ModDrawCharacter(
     int oldx,
     int oldy,
     int oldz,
+    int unused,
+    int unused,
+    int unused,
     int type,
     int priority,
     int wait,
@@ -49,6 +52,7 @@ ModDrawCharacterWithFiltering(
     string texture,
     string defaultSprite, // "0" / "1" / "2", used when LipSync is disabled
     string mask,
+    int unused,
     int x,
     int y,
     bool move,
