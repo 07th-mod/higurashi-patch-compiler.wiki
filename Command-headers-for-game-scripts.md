@@ -20,7 +20,6 @@ DrawBustshot(
   bool isblocking
 )
 
-
 DrawSprite(
   int layer,
   string texture,
