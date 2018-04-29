@@ -16,7 +16,27 @@ DrawBustshot(
   int unused,
   int type,
   int priority,
-  float wait,
+  int wait,
+  bool isblocking
+)
+
+
+DrawSprite(
+  int layer,
+  string texture,
+  string mask,
+  int x,
+  int y,
+  int z,
+  int originx,
+  int originy,
+  int angle,
+  bool unused,
+  bool unused,
+  int style,
+  int alpha,
+  int priority,
+  int wait,
   bool isblocking
 )
 ```
