@@ -20,6 +20,16 @@ DrawBustshot(
   bool isblocking
 )
 
+MoveBustshot(
+    int layer,
+    string textureName,
+    int x,
+    int y,
+    int z,
+    float wait,
+    bool flag
+)
+
 DrawSprite(
   int layer,
   string texture,
@@ -37,5 +47,17 @@ DrawSprite(
   int priority,
   int wait,
   bool isblocking
+)
+
+MoveSprite(
+    int layer,
+    int x,
+    int y,
+    int z,
+    int angle,
+    float num,
+    int easetype,
+    float wait,
+    bool flag
 )
 ```
