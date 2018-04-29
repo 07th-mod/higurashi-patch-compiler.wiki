@@ -3,8 +3,14 @@ Better formating for PS3 scripts
 
 By @Norgus.
 
+Whole script:
 ```
-sed -n '27271,27625p' HigurashiPS3-Script.txt | sed '/^$/ d' | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*(.[0-9]+/[0-9]+/[0-9a-z]+):\n\1:g' sed -e 's:\.:\t:' | sed -e 's:^r::'
+sed '/^$/ d' HigurashiPS3-Script.txt | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*(.[0-9]+/[0-9]+/[0-9a-z]+):\n\1:g' | sed -e 's:\.:\t:' | sed -e 's:^r::'
+```
+
+For a specific range of lines in the file:
+```
+sed -n '27271,27625p' HigurashiPS3-Script.txt  | sed '/^$/ d' | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*(.[0-9]+/[0-9]+/[0-9a-z]+):\n\1:g' | sed -e 's:\.:\t:' | sed -e 's:^r::'
 ```
 
 Explained:
