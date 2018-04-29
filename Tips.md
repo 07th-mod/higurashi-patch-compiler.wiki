@@ -51,3 +51,53 @@ S13/00/551200019        鷹野さんはその中から、組みやすいと思�
 S13/00/551200020        「この件、しばらく先方と私の方で調整します。
 S13/00/551200021        もちろん、鷹野さんの満足の行く形で決着できるようにしますので、しばらく朗報を待ってください」
 ```
+
+
+Similar formating to the above for PC scripts
+----
+for a given script file:
+```
+grep -P '(Output|ModPlayVoiceLS)' omake_04.txt | sed -r -e 's:^[^>]*>([^<]+)<.*:###\1:g' | sed -r -e 's:^\s*ModPlay.*"(.*)".*:\1\t:' | grep -v "^\s\+if" | sed -r -e 's:^.*"(.*)".*:\1:' | sed 's:###:\n:' | perl -p -e 's:\t\n:\t:'
+```
+
+Explained:
+```
+# get printed lines and voices
+grep -P '(Output|ModPlayVoiceLS)'
+
+# truncate name lines to just the Japanese name preceded by ###
+sed -r -e 's:^[^>]*>([^<]+)<.*:###\1:g'
+
+# trunkate voice lines to the path + a tab
+sed -r -e 's:^\s*ModPlay.*"(.*)".*:\1\t:'
+
+# get rid of empty conditional lines
+grep -v "^\s\+if"
+
+# keep only what's in quotes on lines containing quotes
+sed -r -e 's:^.*"(.*)".*:\1:'
+
+# replace ### with newline (newline above character name)
+sed 's:###:\n:'
+
+# bring spoken lines onto same line as voice path
+perl -p -e 's:\t\n:\t:'
+```
+
+Example output:
+```
+レナ
+ps3/s20/02/440200346    「プレイヤーの皆さんには、この謎に満ちた物語を様々な角度から捉え、吟味する権利があります。
+
+レナ
+ps3/s20/02/440200347    …例えば、劇中に散りばめられた謎について、推理をし、それを発表して反響を得たりすることもまた、楽しいかと思います。」
+
+レナ
+ps3/s20/02/440200348    「いよいよ…、次回のシナリオから解答編。
+
+レナ
+『目明し編（仮称）』となります。
+
+レナ
+　……でも、解答というのは寂しいもので、明かすことによって、これまで許されていたあらゆる可能性への想像が、急激に狭められてしまうという悲しい力があります。」
+```
