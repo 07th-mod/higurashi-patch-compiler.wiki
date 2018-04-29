@@ -1,4 +1,7 @@
-Better formating for PS3 scripts (by @Norgus):
+Better formating for PS3 scripts
+----
+
+By @Norgus.
 
 ```
 sed -n '27271,27625p' HigurashiPS3-Script.txt | sed '/^$/ d' | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*(.[0-9]+/[0-9]+/[0-9a-z]+):\n\1:g' sed -e 's:\.:\t:' | sed -e 's:^r::'
