@@ -40,7 +40,7 @@ ModDrawCharacter(
     int type,
     int priority,
     int wait,
-    bool flag
+    bool isblocking
 )
 
 ModDrawCharacterWithFiltering(
@@ -59,7 +59,7 @@ ModDrawCharacterWithFiltering(
     int originx,
     int priority,
     int wait,
-    bool flag
+    bool isblocking
 )
 
 ModNVLADVModeSettingLoad(
@@ -99,7 +99,7 @@ ModPlayVoiceLS(
     int character,
     string filename, //.ogg
     int volume,
-    bool flag
+    bool lipSync
 )
 ```
 
@@ -132,8 +132,9 @@ MoveBustshot(
     int x,
     int y,
     int z,
+    int unused,
     int wait,
-    bool flag
+    bool isblocking
 )
 
 DrawSprite(
@@ -163,7 +164,8 @@ MoveSprite(
     int angle,
     int alpha,
     int easetype,
+    int unused,
     int wait,
-    bool flag
+    bool isblocking
 )
 ```
