@@ -126,6 +126,24 @@ DrawBustshot(
     bool isblocking
 )
 
+DrawBustshotWithFiltering(
+    int layer,
+    string texture,
+    string mask,
+    int unused,
+    int x,
+    int y,
+    bool move,
+    int oldx,
+    int oldy,
+    int oldz,
+    int z,
+    int originx,
+    int priority,
+    float wait,
+    bool isblocking
+)
+
 MoveBustshot(
     int layer,
     string texture,
