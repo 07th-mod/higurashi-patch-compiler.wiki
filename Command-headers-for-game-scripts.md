@@ -29,7 +29,7 @@ ModDrawBustshot(
     int layer, 
     int character, 
     string texture,
-    string filetype, //???
+    string defaultSprite, // "0" / "1" / "2", used when LipSync is disabled
     int x,
     int y,
     int z,
