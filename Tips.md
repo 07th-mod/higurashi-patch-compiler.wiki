@@ -5,12 +5,12 @@ By @Norgus.
 
 Whole script:
 ```
-sed '/^$/ d' HigurashiPS3-Script.txt | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*(.[0-9]+/[0-9]+/[0-9a-zA-Z]+):\n\1:g' | sed -e 's:\.:\t:' | sed -e 's:^r::' | sed -r -e '/^[^Ss]/ s/[kr]/\n/g'
+sed '/^$/ d' HigurashiPS3-Script.txt | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*S([0-9]+/[0-9]+/[0-9a-zA-Z]+):\ns\1:g' | sed -e 's:\.:\t:' | sed -e 's:^r::' | sed -r -e '/^[^Ss]/ s/[kr]/\n/g'
 ```
 
 For a specific range of lines in the file:
 ```
-sed -n '124578,124670p' HigurashiPS3-Script.txt  | sed '/^$/ d' | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*(.[0-9]+/[0-9]+/[0-9a-zA-Z]+):\n\1:g' | sed -e 's:\.:\t:' | sed -e 's:^r::' | sed -r -e '/^[^Ss]/ s/[kr]/\n/g'
+sed -n '124578,124670p' HigurashiPS3-Script.txt  | sed '/^$/ d' | sed -e 's/^\(.*\)rv/\n\1/' | sed -r -e 's:[a-z|]*S([0-9]+/[0-9]+/[0-9a-zA-Z]+):\ns\1:g' | sed -e 's:\.:\t:' | sed -e 's:^r::' | sed -r -e '/^[^Ss]/ s/[kr]/\n/g'
 ```
 
 Explained:
@@ -25,8 +25,8 @@ sed '/^$/ d'
 # put character name on own line
 sed -e 's/^\(.*\)rv/\n\1/'
 
-# get rid of crap before audio paths and use new line
-sed -r -e 's:[a-z|]*(.[0-9]+/[0-9]+/[0-9a-zA-Z]+):\n\1:g'
+# get rid of crap before audio paths and use new line, lowercase the S in the path
+sed -r -e 's:[a-z|]*S([0-9]+/[0-9]+/[0-9a-zA-Z]+):\ns\1:g'
 
 # replace periods (only appear after file paths) with tabs
 sed -e 's:\.:\t:' 
@@ -72,7 +72,7 @@ Similar formating to the above for PC scripts
 ----
 for a given script file:
 ```
-grep -P '(Output|ModPlayVoiceLS)' omake_04.txt | sed -r -e 's:^[^>]*>([^<]+)<.*:###\1:g' | sed -r -e 's:^\s*ModPlay.*"(.*)".*:\1\t:' | grep -v "^\s\+if" | sed -r -e 's:^.*"(.*)".*:\1:' | sed 's:###:\n:' | perl -p -e 's:\t\n:\t:' | sed -r -e 's:^ps./::'
+grep -P '(Output|ModPlayVoiceLS)' omake_04.txt | sed -r -e 's:^[^>]*>([^<]+)<.*:###\1:g' | sed -r -e 's:^\s*ModPlay.*"(.*)".*:\1\t:' | grep -v "^\s\+if" | sed -r -e 's:^.*"(.*)".*:\1:' | sed 's:###:\n:' | perl -p -e 's:\t\n:\t:' | sed -r -e 's:^ps./::' | sed -r -e 's:^　*::'
 ```
 
 Explained:
@@ -100,6 +100,9 @@ perl -p -e 's:\t\n:\t:'
 
 # remove ps2 / ps3 prefix from paths
 sed -r -e 's:^ps./::'
+
+# get rid of Japanese whitespace at beginning of lines (matches PS3 script better)
+sed -r -e 's:^　*::'
 ```
 
 Example output:
