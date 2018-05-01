@@ -125,6 +125,18 @@ s20/02/440200348        「いよいよ…、次回のシナリオから解答�
 
 ```
 
+Formatting for comparing the original PC script to the modded pc script (still only Japanese lines)
+----
+For original script:
+```
+grep -P '(Output|ModPlayVoiceLS)' onik_001.txt | sed -r -e 's:^.*"(.*)".*:\1:' | sed -r -e 's:^　*::' | sed -r -e 's:^\\n(\\n)?$::' | sed '/^$/ d'
+```
+
+For modded script:
+```
+grep -P '(Output|ModPlayVoiceLS)' ../Update/onik_001.txt | sed -r -e 's:^.*"(.*)".*:\1:' | sed -r -e 's:^　*::' | sed -r -e 's:^\\n(\\n)?$::' | sed '/^$/ d' | sed '/^[<s]/ d'
+```
+
 Tool for improving diff
 ----
 
