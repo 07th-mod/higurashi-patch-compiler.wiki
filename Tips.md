@@ -129,12 +129,12 @@ Formatting for comparing the original PC script to the modded pc script (still o
 ----
 For original script:
 ```
-grep -P '(Output|ModPlayVoiceLS)' onik_001.txt | sed -r -e 's:^.*"(.*)".*:\1:' | sed -r -e 's:^　*::' | sed -r -e 's:^\\n(\\n)?$::' | sed '/^$/ d'
+grep -P 'Output' Onik_PC_orig/onik_001.txt | sed -r -e 's:^.*"(.*)".*:\1:' | sed -r -e 's:^　*::' | sed -r -e 's:^\\n(\\n)?$::' | sed '/^$/ d'
 ```
 
 For modded script:
 ```
-grep -P '(Output|ModPlayVoiceLS)' ../Update/onik_001.txt | sed -r -e 's:^.*"(.*)".*:\1:' | sed -r -e 's:^　*::' | sed -r -e 's:^\\n(\\n)?$::' | sed '/^$/ d' | sed '/^[<s]/ d'
+grep -P '(Output|ModPlayVoiceLS)' onik_001.txt | sed -r -e 's:^.*"(.*)".*:\1:' | sed -r -e 's:^　*::' | sed -r -e 's:^\\n(\\n)?$::' | sed '/^$/ d' | sed '/^[<s]/ d'
 ```
 
 Tool for improving diff
