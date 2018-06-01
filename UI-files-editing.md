@@ -12,6 +12,7 @@ There are some gotchas you need to know about to work on these:
 
 1. From Tata onwards you need to have `sharedassets0.assets.resS` next to `sharedassets0.assets` for the edits to work correctly. You also need to ship the resS file along with the assets file. The resS file is not always changed but ommiting it can lead to some very nasty errors.
 2. Windows and Mac are using different verions of the assets files so we need 2 variants for each chapter.
+3. You cannot save to the same file you have opened.
 
 Also some issues specific for certain chapters:
 
