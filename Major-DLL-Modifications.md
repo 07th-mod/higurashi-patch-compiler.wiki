@@ -1,5 +1,9 @@
 This page describes major DLL modifications made to the game.  So far by no means a complete list.
 
+# Lipsync
+
+Nothing yet here as far as high-level documentation, but [this page](07th-mod/higurashi-patch-compiler/wiki/Lipsync-Development) details how to start from scratch and arrive at the final implementation.
+
 # Movie Support
 
 [Issue Thread](/07th-mod/higurashi-dlls/issues/3)
