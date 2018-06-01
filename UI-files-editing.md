@@ -6,7 +6,7 @@ So far I only tried AssetBundleExtractor so I'll describe how to work with that.
 
 To export a PNG, select the texture you want to export, click Plugins -> Export PNG.
 
-For importing select the texture again, click Plugins > Edit > Load (button at the bottom right) and select the png file you want to use.
+For importing select the texture again, click Plugins > Edit. Here check Texture format and if it is RBG24 then change it to ARBG32 (this is necessary for transparent images to work correctly). The click the Load button (at the bottom right) and select the png file you want to use.
 
 There are some gotchas you need to know about to work on these:
 
