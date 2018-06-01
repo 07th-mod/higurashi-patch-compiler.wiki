@@ -105,6 +105,10 @@ ModPlayVoiceLS(
     int volume,
     bool lipSync
 )
+
+ModPlayMovie(
+    string movieName // Where exists StreamingAssets/Movies/<movieName>.ogv or .mp4
+)
 ```
 
 Engine Commands
