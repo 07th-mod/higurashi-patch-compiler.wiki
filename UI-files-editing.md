@@ -19,6 +19,6 @@ Also some issues specific for certain chapters:
 
 5. Arrow keys in TipsPrefab.png are swapped in Onikakushi.
 6. MG version of Tatarigoroshi uses older engine and needs separate assets file. Combined with OS variants we need 4 versions of the assets and resS files for Tatarigoroshi.
-7. ChapterPreview.png for Meakashi has the lines swapped. You can't use the same file as for question arcs. Hopefully it will be consistent with the other answer arcs.
-8. configbg.png is contained twice in the Meakashi assets file. Editing the first one has no effect in the game.
-
+7. TipsPrefab.png in Himatsubushi assets contains tip previews for Tatarigoroshi as well. Apparently some MG employee forgot to remove them when compiling Hima assets.
+8. ChapterPreview.png for Meakashi has the lines swapped. You can't use the same file as for question arcs. Hopefully it will be consistent with the other answer arcs.
+9. configbg.png is contained twice in the Meakashi assets file. Editing the first one has no effect in the game.
