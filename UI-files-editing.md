@@ -1,0 +1,20 @@
+(written by @enumag)
+
+To edit the UI files (sharedassets0.assets) you will need a program such as [AssetBundleExtractor](https://7daystodie.com/forums/showthread.php?22675-Unity-Assets-Bundle-Extractor) or UnityEx.
+
+So far I only tried AssetBundleExtractor so I'll describe how to work with that.
+
+To export a PNG, select the texture you want to export, click Plugins -> Export PNG.
+
+For importing select the texture again, click Plugins > Edit > Load (button at the bottom right) and select the png file you want to use.
+
+There are some gotchas you need to know about to work on these:
+
+1. From Tata onwards you need to have `sharedassets0.assets.resS` next to `sharedassets0.assets` for the edits to work correctly. You also need to ship the resS file along with the assets file. The resS file is not always changed but ommiting it can lead to some very nasty errors.
+2. Windows and Mac are using different verions of the assets files so we need 2 variants for each chapter.
+
+Also some issues specific for certain chapters:
+
+3. MG version of Tatarigoroshi uses older engine and needs separate assets file. Combined with OS variants we need 4 versions of the assets and resS files for Tatarigoroshi.
+4. ChapterPreview.png for Meakashi has the lines swapped. You can't use the same file as for question arcs. Hopefully it will be consistent with the rest.
+5. configbg.png is contained twice in the Meakashi assets file. Editing the first one has no effect in the game.
